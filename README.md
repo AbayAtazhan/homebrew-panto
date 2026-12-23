@@ -11,10 +11,8 @@ brew tap AbayAtazhan/panto
 brew install --cask panto
 ```
 
-Panto is not notarized yet. If macOS blocks the first launch, use `--no-quarantine` or run:
+Panto is not notarized by Apple yet. If macOS blocks the first launch, open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
 
-```sh
-xattr -dr com.apple.quarantine /Applications/Panto.app
-```
+Uninstalling, with or without `--zap`, keeps your recordings in `~/Movies/Panto`.
 
 Source: https://github.com/AbayAtazhan/panto
